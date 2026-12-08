@@ -2,14 +2,14 @@
 min_version = "2026.11.1"
 
 [tools]
-lefthook = "2.3.0"
+lefthook = "2.3.1"
 node = "26.14.0"
 "github:oxc-project/oxc" = { version = "0.81.0", version_prefix = "oxfmt_v", matching_regex = "^oxfmt-", rename_exe = "oxfmt" }
 # @yarnpkg/libzip 3.2.2 shipped without provenance where 3.2.0 had it, so mise's
 # no-downgrade trust policy refuses the whole tree. It reaches us through
 # @yarnpkg/core, which requires ^3.2.2 — the floor, so no renovate version can
 # resolve past it. Drop the exclude once upstream publishes an attested release.
-"npm:renovate" = { version = "45.15.1", trust_policy_excludes = [
+"npm:renovate" = { version = "45.15.3", trust_policy_excludes = [
   "@yarnpkg/libzip",
 ] }
 shellcheck = "0.12.0"
