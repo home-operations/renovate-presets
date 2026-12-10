@@ -3,7 +3,7 @@ min_version = "2026.11.1"
 
 [tools]
 lefthook = "2.3.1"
-node = "26.14.0"
+node = "26.15.0"
 "github:oxc-project/oxc" = { version = "0.81.0", version_prefix = "oxfmt_v", matching_regex = "^oxfmt-", rename_exe = "oxfmt" }
 # @yarnpkg/libzip 3.2.2 shipped without provenance where 3.2.0 had it, so mise's
 # no-downgrade trust policy refuses the whole tree. It reaches us through
