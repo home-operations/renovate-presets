@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       renovate:
-        specifier: 45.32.4
-        version: 45.32.4(supports-color@7.2.0)(typanion@3.14.0)
+        specifier: 45.32.5
+        version: 45.32.5(supports-color@7.2.0)(typanion@3.14.0)
 
 packages:
 
@@ -453,8 +453,8 @@ packages:
       '@opentelemetry/api':
         optional: true
 
-  '@renovatebot/base-image@14.11.2':
-    resolution: {integrity: sha512-D8MtZPioP1FJUixuMc+cLYS/vIgtyZ5uujw1UQ7SCLEOaccp4/s7uhS9dZz3TJqfhIBM88blsG7tc5glkpd+OA==}
+  '@renovatebot/base-image@14.11.3':
+    resolution: {integrity: sha512-pl1d0ONF1yzk1Hcr6pCliRQaTtPyrNxuuQ/5RzlSWULOH5GxAzDNESZsaxbcCg54zPBkvewA1cTeVIeS7DoISA==}
     engines: {node: '>=24.10.0'}
     peerDependencies:
       zod: ^4.0.0
@@ -1931,8 +1931,8 @@ packages:
   remark@15.0.1:
     resolution: {integrity: sha512-Eht5w30ruCXgFmxVUSlNWQ9iiimq07URKeFS3hNc8cUWy1llX4KDWfyEDZRycMc+znsN9Ux5/tJ/BFdgdOwA3A==}
 
-  renovate@45.32.4:
-    resolution: {integrity: sha512-F1fwGHnfQW7zoXOIbt5LjLbD0TLgKsukx/FV9qgrIo6+bGFBLBxVyWBJjKuE4+V4MzyWWNL9ZStObg7+1Vn4gA==}
+  renovate@45.32.5:
+    resolution: {integrity: sha512-0i9bGGjgoXsXNPrhus8xmNVSF4i0ynE66m2cczjOY+Xp2/ipzbMBM7E8FGDgcfB3ajBeFc5Rp0UsEr8L5jer9Q==}
     engines: {node: ^24.22.3 || ^26.13.1, pnpm: ^11.0.0}
     hasBin: true
 
@@ -2123,8 +2123,8 @@ packages:
     resolution: {integrity: sha512-to/OxuCk5DeVONcjjODT7aeoRq5NIPPlfPc0tNML+wLlnf6u5BcJz97Uukv3pT3jzorkFhUevylkAiBr+ZmV2w==}
     engines: {node: '>=18'}
 
-  tar@8.1.3:
-    resolution: {integrity: sha512-fHIMw03Uyq1N9ZKZhNjz3lEgr/vvZ8FtkVMxkXVSNFnNGZiSeEelLsP3RkVEq8kZbyT7u8schJSKAuMZpyOIEg==}
+  tar@8.1.4:
+    resolution: {integrity: sha512-ECla8hXoVFtWxeDk4vZe7841EcAwLBP+W6YqKHZ95O+GEiyw5xI94UF6fKe4jTg+fa+njyf2iaBLtpn3zzPx/g==}
     engines: {node: '>=22'}
 
   tinyglobby@0.2.17:
@@ -2959,7 +2959,7 @@ snapshots:
     optionalDependencies:
       '@opentelemetry/api': 1.10.0
 
-  '@renovatebot/base-image@14.11.2(zod@4.6.7)':
+  '@renovatebot/base-image@14.11.3(zod@4.6.7)':
     dependencies:
       '@containerbase/base': 15.1.30(zod@4.6.7)
     optionalDependencies:
@@ -4459,7 +4459,7 @@ snapshots:
       nopt: 10.0.1
       proc-log: 7.0.0
       semver: 7.8.6
-      tar: 8.1.3
+      tar: 8.1.4
       tinyglobby: 0.2.17
       undici: 8.14.1
       which: 7.0.0
@@ -4693,7 +4693,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  renovate@45.32.4(supports-color@7.2.0)(typanion@3.14.0):
+  renovate@45.32.5(supports-color@7.2.0)(typanion@3.14.0):
     dependencies:
       '@aws-sdk/client-codecommit': 3.1176.0
       '@aws-sdk/client-ec2': 3.1176.0
@@ -4726,7 +4726,7 @@ snapshots:
       '@pnpm/parse-overrides': 1001.0.4
       '@qnighy/marshal': 0.1.3
       '@redis/client': 6.4.0(@opentelemetry/api@1.10.0)
-      '@renovatebot/base-image': 14.11.2(zod@4.6.7)
+      '@renovatebot/base-image': 14.11.3(zod@4.6.7)
       '@renovatebot/detect-tools': 5.0.0
       '@renovatebot/good-enough-parser': 4.0.3
       '@renovatebot/osv-offline': 4.5.13(supports-color@7.2.0)(zod@4.6.7)
@@ -4808,7 +4808,7 @@ snapshots:
       slugify: 1.6.9
       source-map-support: 0.5.21
       strip-json-comments: 5.1.0
-      tar: 8.1.3
+      tar: 8.1.4
       toml-eslint-parser: 1.0.3
       upath: 3.0.8
       url-join: 6.0.0
@@ -5015,7 +5015,7 @@ snapshots:
       minizlib: 3.1.0
       yallist: 5.0.0
 
-  tar@8.1.3: {}
+  tar@8.1.4: {}
 
   tinyglobby@0.2.17:
     dependencies:
