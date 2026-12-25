@@ -70,10 +70,10 @@ checksum = "sha256:61736b6519adcc3142aba5a7cffe0763cd750f96b58a27ea4c95f109d9fe6
 url = "https://nodejs.org/dist/v26.15.1/node-v26.15.1-darwin-arm64.tar.gz"
 
 [[tools."npm:renovate"]]
-version = "45.47.1"
-aube = { path = "locks/npm-renovate/45.47.1~dd67d2de", digest = "sha256:25ff527075210536e01fb3aedabe2c2f63f582ed6c951b7a879a27910016ca62" }
+version = "45.47.6"
+aube = { path = "locks/npm-renovate/45.47.6~dd67d2de", digest = "sha256:39b588974aaf7f754d415f882eb9d5ed59ef4ca8d0fabe5e9b3b6a4e87b07dc3" }
 backend = "npm:renovate"
-specifiers = ["45.47.1"]
+specifiers = ["45.47.6"]
 
 [tools."npm:renovate".options]
 trust_policy_excludes = '["@yarnpkg/libzip"]'

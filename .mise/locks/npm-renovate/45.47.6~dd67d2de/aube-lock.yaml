@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       renovate:
-        specifier: 45.47.1
-        version: 45.47.1(supports-color@7.2.0)(typanion@3.14.0)
+        specifier: 45.47.6
+        version: 45.47.6(supports-color@7.2.0)(typanion@3.14.0)
 
 packages:
 
@@ -453,8 +453,8 @@ packages:
       '@opentelemetry/api':
         optional: true
 
-  '@renovatebot/base-image@14.17.0':
-    resolution: {integrity: sha512-uyJH6NtFA9WbJzwK1Q0bUAInJ/sWhQB3BqALj3+McoiAH6JkE4Gnx142JhxbiM/u3nOmdiKwK/KhpVnmqWxsbA==}
+  '@renovatebot/base-image@14.17.3':
+    resolution: {integrity: sha512-H28CJ8DJpFptF0DqmhFkjMHd7anK2MyHa5AFtkMWb8dUX6NZ9yBOcmWin5gjAoJrFK+sOwgmFpoSZkt2Kyfcpg==}
     engines: {node: '>=24.10.0'}
     peerDependencies:
       zod: ^4.0.0
@@ -1196,8 +1196,8 @@ packages:
     resolution: {integrity: sha512-DpLKbNU4WylpxJykQujfCcwYWiV/Jhm50Goo0wrVILAv5jOr9d+H+UR3PhSCD2rCCEIg0uc+G+muBTwD54JhDQ==}
     engines: {node: '>= 0.4'}
 
-  google-auth-library@11.4.0:
-    resolution: {integrity: sha512-srwp45k3yG3hyZhE/RphOhRyFO5bEW7uSKtDfJ8qBL76bgP7gRO16rFbXAF1yzltPPaPLzSG+irOCrtnMONiQg==}
+  google-auth-library@11.4.1:
+    resolution: {integrity: sha512-PendZ+c9zzT1LeDURlleb9yzRsuPQbettzSNd5xZlsNPPOG774NVQhWBwa3gMBmUk0w9L9SHGVYqgj2Ed/lB+g==}
     engines: {node: '>=22'}
 
   google-logging-utils@1.1.3:
@@ -1466,8 +1466,8 @@ packages:
     resolution: {integrity: sha512-vtEhXh/gNjI9Yg1u4jX/0YVPMvxzHuGgCm6tC5kZyb08yjGWGnqAjGJvcXbqQR2P3MyMEFnRbpcdFS6PBcLqew==}
     engines: {node: '>=12'}
 
-  markdown-it@15.0.3:
-    resolution: {integrity: sha512-+Az7Ojz3iRGu8KYMvJ6xVhvrxP3eE+vEtJX75Ow88XBpcQNV/0lGX5ZynIIBftREo4DC2jsveAMDaeltmm8QvQ==}
+  markdown-it@15.1.0:
+    resolution: {integrity: sha512-E6taz2PK9J4gjjLUWLEbUO3l6wnlxUMY4rD221N9SQgusthhVyumVewMFdH+qSnIvD6y4Gq5pcEpIhUCeVnsCQ==}
     hasBin: true
 
   markdown-table@3.1.0:
@@ -1937,8 +1937,8 @@ packages:
   remark@15.0.1:
     resolution: {integrity: sha512-Eht5w30ruCXgFmxVUSlNWQ9iiimq07URKeFS3hNc8cUWy1llX4KDWfyEDZRycMc+znsN9Ux5/tJ/BFdgdOwA3A==}
 
-  renovate@45.47.1:
-    resolution: {integrity: sha512-kGt7t39Vd7yC6oKPNP8rSKZmdNVtHjEffa3itv2K+9fKscPaIsNkgrF3L9j3OQcSin89TKt+o3UrQuQRsZcoLQ==}
+  renovate@45.47.6:
+    resolution: {integrity: sha512-9+l2KWBK/f+WCjZqXWFXWz/OrdBTU1hzneCihjvh/ELosEmHj4TCTMB3yRiDHskLw7YOWWDDHH0fFaRj7ohH6w==}
     engines: {node: ^24.22.3 || ^26.13.1, pnpm: ^11.0.0}
     hasBin: true
 
@@ -2965,7 +2965,7 @@ snapshots:
     optionalDependencies:
       '@opentelemetry/api': 1.10.0
 
-  '@renovatebot/base-image@14.17.0(zod@4.6.7)':
+  '@renovatebot/base-image@14.17.3(zod@4.6.7)':
     dependencies:
       '@containerbase/base': 15.1.53(zod@4.6.7)
     optionalDependencies:
@@ -3775,7 +3775,7 @@ snapshots:
       define-properties: 1.2.1
       gopd: 1.2.0
 
-  google-auth-library@11.4.0(supports-color@7.2.0):
+  google-auth-library@11.4.1(supports-color@7.2.0):
     dependencies:
       base64-js: 1.5.1
       ecdsa-sig-formatter: 1.0.11
@@ -4039,7 +4039,7 @@ snapshots:
 
   luxon@3.7.2: {}
 
-  markdown-it@15.0.3:
+  markdown-it@15.1.0:
     dependencies:
       argparse: 3.0.5
       entities: 8.1.0
@@ -4699,7 +4699,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  renovate@45.47.1(supports-color@7.2.0)(typanion@3.14.0):
+  renovate@45.47.6(supports-color@7.2.0)(typanion@3.14.0):
     dependencies:
       '@aws-sdk/client-codecommit': 3.1176.0
       '@aws-sdk/client-ec2': 3.1176.0
@@ -4732,7 +4732,7 @@ snapshots:
       '@pnpm/parse-overrides': 1001.0.4
       '@qnighy/marshal': 0.1.3
       '@redis/client': 6.4.0(@opentelemetry/api@1.10.0)
-      '@renovatebot/base-image': 14.17.0(zod@4.6.7)
+      '@renovatebot/base-image': 14.17.3(zod@4.6.7)
       '@renovatebot/detect-tools': 5.0.0
       '@renovatebot/good-enough-parser': 4.0.3
       '@renovatebot/osv-offline': 4.5.13(supports-color@7.2.0)(zod@4.6.7)
@@ -4773,7 +4773,7 @@ snapshots:
       github-url-from-git: 1.5.0
       glob: 14.0.9
       global-agent: 3.0.0
-      google-auth-library: 11.4.0(supports-color@7.2.0)
+      google-auth-library: 11.4.1(supports-color@7.2.0)
       got: 16.3.2
       graph-data-structure: 4.5.0
       handlebars: 4.7.10
@@ -4786,7 +4786,7 @@ snapshots:
       jsonc-weaver: 0.3.1
       klona: 2.0.6
       luxon: 3.7.2
-      markdown-it: 15.0.3
+      markdown-it: 15.1.0
       markdown-table: 3.1.0
       minimatch: 11.0.13
       moo: 0.5.3
