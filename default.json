@@ -54,12 +54,12 @@
   "customManagers": [
     {
       "customType": "regex",
-      "description": "Process annotated dependencies: a `# renovate: datasource=<ds> depName=<name>` comment followed by a version assignment. Handles YAML values, quoted values, YAML anchors and KEY=value env lines.",
+      "description": "Process annotated dependencies: a `# renovate: datasource=<ds> depName=<name> [versioning=<scheme>]` comment followed by a version assignment. Handles YAML values, quoted values, YAML anchors and KEY=value env lines.",
       "managerFilePatterns": [
         "/.*/"
       ],
       "matchStrings": [
-        "datasource=(?<datasource>\\S+) depName=(?<depName>\\S+)\\n.+(:\\s|=)(&\\S+\\s)?[\"']?(?<currentValue>[^\"'\\s]+)[\"']?"
+        "datasource=(?<datasource>\\S+) depName=(?<depName>\\S+)(?:[ \\t]+versioning=(?<versioning>\\S+))?\\n.+(:\\s|=)(&\\S+\\s)?[\"']?(?<currentValue>[^\"'\\s]+)[\"']?"
       ],
       "datasourceTemplate": "{{#if datasource}}{{{datasource}}}{{else}}github-releases{{/if}}"
     },
