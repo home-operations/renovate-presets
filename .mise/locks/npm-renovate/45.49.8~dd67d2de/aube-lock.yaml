@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       renovate:
-        specifier: 45.49.6
-        version: 45.49.6(supports-color@7.2.0)(typanion@3.14.0)
+        specifier: 45.49.8
+        version: 45.49.8(supports-color@7.2.0)(typanion@3.14.0)
 
 packages:
 
@@ -453,8 +453,8 @@ packages:
       '@opentelemetry/api':
         optional: true
 
-  '@renovatebot/base-image@14.18.8':
-    resolution: {integrity: sha512-3VChUY2tuDLjcWo8mXxPWQecdN++CfTHOuM6S05SaiWbXKDNAj3cmXvuaxAMqjlHkrQjQmdZ8PAogjNXU38mpw==}
+  '@renovatebot/base-image@14.18.9':
+    resolution: {integrity: sha512-o51OedgdQTLw/VeNSaSWYjQ99RJKUgV/aDxKqaHpybvV8eqe0ZI2er9v/fyCLY2twT6nrCM4gRXdaBWxyB0jgQ==}
     engines: {node: '>=24.10.0'}
     peerDependencies:
       zod: ^4.0.0
@@ -466,8 +466,8 @@ packages:
     resolution: {integrity: sha512-auJDVBrP3LtjjlZ7bLe1G2SXxAOpY77DmM56UacCQL9RTCfIj6wSEEUtTZIUMZemSc3+sCOVYwlMlhyzBMZ3wA==}
     engines: {node: '>=24.10.0', pnpm: '>=10.0.0'}
 
-  '@renovatebot/good-enough-parser@4.0.3':
-    resolution: {integrity: sha512-D8PRmC0voAmSzdXaPQT9JJNm+QeXpwQDXzbuf0hXIxg4EgSc4X8J+REseT3aaacOC9zht4Ntpb0tnjwQEL2nfg==}
+  '@renovatebot/good-enough-parser@4.0.4':
+    resolution: {integrity: sha512-5QJf+Jqdadal16NS/eNHbNNQIw6R1xgOms9DQ9m/ZLNqUDh/seoPQhRt4ub5TIo0qKUvJd4SBEUe6DRgtXuzyA==}
     engines: {node: '>=24.10.0', pnpm: '>=10.0.0'}
 
   '@renovatebot/osv-offline-db@4.5.13':
@@ -567,8 +567,8 @@ packages:
     resolution: {integrity: sha512-5zwIq818NrOqhQMA+QGIZF2rCh6n8csOcavrz/26rjEjB0PZLyoo5K8hViViXMIH0qAOPBWrN3NehCSF/awPHA==}
     engines: {node: '>=18'}
 
-  '@thi.ng/zipper@2.1.181':
-    resolution: {integrity: sha512-hNnVHHGjZziANFqIVokVIIHvSfr7ICZhLEWr5Azo/DCEFb+k6/u2Pi9esHFoC+8HNu5kIHRDW5J8eKNwab1fIA==}
+  '@thi.ng/zipper@2.1.183':
+    resolution: {integrity: sha512-z4jI+82yojurw3vo5k52t6NIMAKTErwAEbEtnKUEJN8X8NSydf57HRwZ2PcJp/z3s3HNV8u6uh9loNbxf7IgEw==}
     engines: {node: '>=18'}
 
   '@types/cacheable-request@6.0.3':
@@ -1937,8 +1937,8 @@ packages:
   remark@15.0.1:
     resolution: {integrity: sha512-Eht5w30ruCXgFmxVUSlNWQ9iiimq07URKeFS3hNc8cUWy1llX4KDWfyEDZRycMc+znsN9Ux5/tJ/BFdgdOwA3A==}
 
-  renovate@45.49.6:
-    resolution: {integrity: sha512-7SVtktwPYf3GRfHKRhWZhpS1p4s9+t6MiC+grFMOFF7bE+4d9m5PIWyMzCon8ntN4E0ecJZCh/MXCaA2vA5W0w==}
+  renovate@45.49.8:
+    resolution: {integrity: sha512-s+Y/Qe7qFSjjqjdnj5CdfK8tawtXtuFRRSpmiT62W15brq/smi66KCqDO6RZ5CE0f2RGr+NgY8SyqDoRfeeDdw==}
     engines: {node: ^24.22.3 || ^26.13.1, pnpm: ^11.0.0}
     hasBin: true
 
@@ -2965,7 +2965,7 @@ snapshots:
     optionalDependencies:
       '@opentelemetry/api': 1.10.0
 
-  '@renovatebot/base-image@14.18.8(zod@4.6.7)':
+  '@renovatebot/base-image@14.18.9(zod@4.6.7)':
     dependencies:
       '@containerbase/base': 15.1.56(zod@4.6.7)
     optionalDependencies:
@@ -2978,9 +2978,9 @@ snapshots:
       upath: 3.0.8
       zod: 4.6.7
 
-  '@renovatebot/good-enough-parser@4.0.3':
+  '@renovatebot/good-enough-parser@4.0.4':
     dependencies:
-      '@thi.ng/zipper': 2.1.181
+      '@thi.ng/zipper': 2.1.183
       '@types/moo': 0.5.10
       klona: 2.0.6
       moo: 0.5.3
@@ -3088,7 +3088,7 @@ snapshots:
       '@thi.ng/api': 8.12.29
       '@thi.ng/errors': 2.6.20
 
-  '@thi.ng/zipper@2.1.181':
+  '@thi.ng/zipper@2.1.183':
     dependencies:
       '@thi.ng/api': 8.12.29
       '@thi.ng/arrays': 2.14.29
@@ -4699,7 +4699,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  renovate@45.49.6(supports-color@7.2.0)(typanion@3.14.0):
+  renovate@45.49.8(supports-color@7.2.0)(typanion@3.14.0):
     dependencies:
       '@aws-sdk/client-codecommit': 3.1176.0
       '@aws-sdk/client-ec2': 3.1176.0
@@ -4732,9 +4732,9 @@ snapshots:
       '@pnpm/parse-overrides': 1001.0.4
       '@qnighy/marshal': 0.1.3
       '@redis/client': 6.4.0(@opentelemetry/api@1.10.0)
-      '@renovatebot/base-image': 14.18.8(zod@4.6.7)
+      '@renovatebot/base-image': 14.18.9(zod@4.6.7)
       '@renovatebot/detect-tools': 5.0.0
-      '@renovatebot/good-enough-parser': 4.0.3
+      '@renovatebot/good-enough-parser': 4.0.4
       '@renovatebot/osv-offline': 4.5.13(supports-color@7.2.0)(zod@4.6.7)
       '@renovatebot/pep440': 6.0.1
       '@renovatebot/pgp': 2.0.7
