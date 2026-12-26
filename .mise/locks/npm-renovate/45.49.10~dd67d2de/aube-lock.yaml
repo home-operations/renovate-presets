@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       renovate:
-        specifier: 45.49.8
-        version: 45.49.8(supports-color@7.2.0)(typanion@3.14.0)
+        specifier: 45.49.10
+        version: 45.49.10(supports-color@7.2.0)(typanion@3.14.0)
 
 packages:
 
@@ -177,8 +177,8 @@ packages:
     resolution: {integrity: sha512-wgm9Ehl2jpeqP3zw/7mo3kRHFp5MEDhqAdwy1fTGkHAwnkGOVsgpvQhL8B5n1qlb01jV3n/bI0ZfZp5lWA1k4w==}
     engines: {node: '>=18.0.0'}
 
-  '@isaacs/nonrecursive-glob-match@1.1.11':
-    resolution: {integrity: sha512-sOusAQgGncjOTVw+B4F9fZOiyW4Azu+iMCg7zGOSCCUE6G3NgYL7FITkl2vb1sKbSTbZq+7vbd9OYqcGi4ls2g==}
+  '@isaacs/nonrecursive-glob-match@1.1.13':
+    resolution: {integrity: sha512-ap2HdFYRGVOtvlEWco4U6rroKG8eFIjVCZPggbCBzctGQ/b/U6AFpfYiQazEkpo7aHxf6e7rJjjuRttbcgCylQ==}
 
   '@js-sdsl/ordered-map@4.4.2':
     resolution: {integrity: sha512-iUKgm52T8HOE/makSxjqoWhe95ZJA1/G1sYsGev2JDKUSS14KAgg1LHb+Ba+IPow0xflbnSkOsZcO08C7w1gYw==}
@@ -849,8 +849,8 @@ packages:
     resolution: {integrity: sha512-M22AqGQpnUb35pzV2lu0VNH4M0DzUrcqzkI71K8u6OtbVmkIWH4Jkb+2jwqi1kAooaNezm5AbErJizspj6k4qw==}
     engines: {node: '>=18.0'}
 
-  cronstrue@3.69.0:
-    resolution: {integrity: sha512-zn3jLjOzRZFiFRJTZpHqAoipzFDHo5VzvU3bUnfuh5DeKGk6LHzjYwyAoIz42FC4X/vi7C/26UDRrg1k588Xcg==}
+  cronstrue@3.70.0:
+    resolution: {integrity: sha512-CiV9/3LTXco7UBsKzB3aRuNRlrVUUwesmx1oNejPdYkFkqWbiRc3oElOKGlXMFk1qNwp0hWdudV31tb+BE/mbA==}
     hasBin: true
 
   cross-spawn@7.1.2:
@@ -1937,8 +1937,8 @@ packages:
   remark@15.0.1:
     resolution: {integrity: sha512-Eht5w30ruCXgFmxVUSlNWQ9iiimq07URKeFS3hNc8cUWy1llX4KDWfyEDZRycMc+znsN9Ux5/tJ/BFdgdOwA3A==}
 
-  renovate@45.49.8:
-    resolution: {integrity: sha512-s+Y/Qe7qFSjjqjdnj5CdfK8tawtXtuFRRSpmiT62W15brq/smi66KCqDO6RZ5CE0f2RGr+NgY8SyqDoRfeeDdw==}
+  renovate@45.49.10:
+    resolution: {integrity: sha512-feLlw7P3d0VAjm8bW8ru+sqvXG65UnIFfCR3J0dXlH+WIP7h/JQZDdII/GnkMqFv3SUz3d+wEWvRvyLcE5EJpg==}
     engines: {node: ^24.22.3 || ^26.13.1, pnpm: ^11.0.0}
     hasBin: true
 
@@ -1990,8 +1990,8 @@ packages:
     resolution: {integrity: sha512-b3rppTKm9T+PsVCBEOUR46GWI7fdOs00VKZ1+9c1EWDaDMvjQc6tUwuFyIprgGgTcWoVHSKrU8H31ZHA2e0RHA==}
     engines: {node: '>=10'}
 
-  sax@1.6.2:
-    resolution: {integrity: sha512-LsruXmwJLcJOFrllGfJTKFz77aqsretbvwhNhEW3Pk9t4M5WNiwT8wdxoHBnupsMVIw8LSGd/ZoXsWHo12YTew==}
+  sax@1.7.0:
+    resolution: {integrity: sha512-sq1UrzrIDcC8smnwdVUrcYDLwsP4+WRFa1RicU4/4+qD0k38mU04jRbqGqdIugJNVRR2FPHoxFy4nCD7t3UHvA==}
     engines: {node: '>=11.0.0'}
 
   semver-compare@1.0.0:
@@ -2681,7 +2681,7 @@ snapshots:
     dependencies:
       minipass: 7.1.3
 
-  '@isaacs/nonrecursive-glob-match@1.1.11': {}
+  '@isaacs/nonrecursive-glob-match@1.1.13': {}
 
   '@js-sdsl/ordered-map@4.4.2': {}
 
@@ -3391,7 +3391,7 @@ snapshots:
 
   croner@11.1.0: {}
 
-  cronstrue@3.69.0: {}
+  cronstrue@3.70.0: {}
 
   cross-spawn@7.1.2:
     dependencies:
@@ -4382,7 +4382,7 @@ snapshots:
 
   minimatch@11.0.13:
     dependencies:
-      '@isaacs/nonrecursive-glob-match': 1.1.11
+      '@isaacs/nonrecursive-glob-match': 1.1.13
       brace-expansion: 5.1.6
 
   minimatch@3.1.5:
@@ -4699,7 +4699,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  renovate@45.49.8(supports-color@7.2.0)(typanion@3.14.0):
+  renovate@45.49.10(supports-color@7.2.0)(typanion@3.14.0):
     dependencies:
       '@aws-sdk/client-codecommit': 3.1176.0
       '@aws-sdk/client-ec2': 3.1176.0
@@ -4755,7 +4755,7 @@ snapshots:
       commander: 15.1.0
       common-tags: 1.8.2
       croner: 11.1.0
-      cronstrue: 3.69.0
+      cronstrue: 3.70.0
       deepmerge: 4.3.1
       dequal: 2.0.3
       detect-indent: 7.0.2
@@ -4805,7 +4805,7 @@ snapshots:
       remark-gfm: 4.0.1(supports-color@7.2.0)
       remark-github: 12.0.0
       safe-stable-stringify: 2.5.0
-      sax: 1.6.2
+      sax: 1.7.0
       semver: 7.8.6
       semver-stable: 3.0.0
       semver-utils: 1.1.4
@@ -4882,7 +4882,7 @@ snapshots:
 
   safe-stable-stringify@2.5.0: {}
 
-  sax@1.6.2: {}
+  sax@1.7.0: {}
 
   semver-compare@1.0.0: {}
 
@@ -5194,7 +5194,7 @@ snapshots:
 
   xmldoc@3.0.0:
     dependencies:
-      sax: 1.6.2
+      sax: 1.7.0
 
   xtend@4.0.2: {}
 
