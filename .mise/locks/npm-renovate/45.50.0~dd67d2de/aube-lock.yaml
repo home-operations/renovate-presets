@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       renovate:
-        specifier: 45.49.13
-        version: 45.49.13(supports-color@7.2.0)(typanion@3.14.0)
+        specifier: 45.50.0
+        version: 45.50.0(supports-color@7.2.0)(typanion@3.14.0)
 
 packages:
 
@@ -445,8 +445,8 @@ packages:
       '@opentelemetry/api':
         optional: true
 
-  '@renovatebot/base-image@14.18.10':
-    resolution: {integrity: sha512-2QzusHg8B7vB5YJHEU9ZP/weYb/d6ZNUbAI3XNdf/O/iW1QFHOcJ7V0/csw8T6M08DwuvIaSLJdQHYLeZlPzog==}
+  '@renovatebot/base-image@14.19.0':
+    resolution: {integrity: sha512-IzlrZfGiiSx+iawnLL5c6bvHkZ8KBv/Evrl9b/zCaBi0HJbp73liQt5HsaTPVB9iXU30WnafcpxO46che2/FUA==}
     engines: {node: '>=24.10.0'}
     peerDependencies:
       zod: ^4.0.0
@@ -1406,8 +1406,8 @@ packages:
     resolution: {integrity: sha512-wI9Nui/L8VfADa/cr/7NQruaASk1k23/Uh1khQ02BCVYiiy8F4AhOGnQzJy3Fl/c44GnYSbZHv8g7EcG3kJ1Qg==}
     engines: {node: '>=20'}
 
-  lru-cache@11.6.7:
-    resolution: {integrity: sha512-OzPAYjpDlvYn0B03965ceic6PHI6zJQBGvpz9cMvDcgm98HiSM3CQ5CNQchiv/uqjLrzvHR0auZESWu2ga8AmQ==}
+  lru-cache@11.6.8:
+    resolution: {integrity: sha512-i5hM0ZXY5JtjWdztpdosleuUR+K6aeGoSVFH/Z7lDjIqUnnBtE/2HtDUvlunLvWM1o/iGRUmjzV6mN1iDgtCyA==}
     engines: {node: 20 || >=22}
 
   luxon@3.7.2:
@@ -1874,8 +1874,8 @@ packages:
   remark@15.0.1:
     resolution: {integrity: sha512-Eht5w30ruCXgFmxVUSlNWQ9iiimq07URKeFS3hNc8cUWy1llX4KDWfyEDZRycMc+znsN9Ux5/tJ/BFdgdOwA3A==}
 
-  renovate@45.49.13:
-    resolution: {integrity: sha512-ivLS5kKzY7dHcfCDhsHybsP5thPdZ+p4OxZ1AJ4iwjU+5gxK36Lap7NR+bIn+NQU8YIJQqXVIUR2RNqJn2a3Iw==}
+  renovate@45.50.0:
+    resolution: {integrity: sha512-k9Om23OPVREoBnGOaoAQUWdll2+JY8+3OvWGure8jjmL6Ch/5eKA/p5d/5oOmadVU6NU2K0xdVltcJe/rOqZEA==}
     engines: {node: ^24.22.3 || ^26.13.1, pnpm: ^11.0.0}
     hasBin: true
 
@@ -2859,7 +2859,7 @@ snapshots:
     optionalDependencies:
       '@opentelemetry/api': 1.10.0
 
-  '@renovatebot/base-image@14.18.10(zod@4.6.7)':
+  '@renovatebot/base-image@14.19.0(zod@4.6.7)':
     dependencies:
       '@containerbase/base': 15.1.56(zod@4.6.7)
     optionalDependencies:
@@ -3182,7 +3182,7 @@ snapshots:
       '@npmcli/fs': 5.0.0
       fs-minipass: 3.0.3
       glob: 13.0.7
-      lru-cache: 11.6.7
+      lru-cache: 11.6.8
       minipass: 7.1.3
       minipass-collect: 2.0.1
       minipass-flush: 1.0.7
@@ -3877,7 +3877,7 @@ snapshots:
 
   lowercase-keys@4.0.1: {}
 
-  lru-cache@11.6.7: {}
+  lru-cache@11.6.8: {}
 
   luxon@3.7.2: {}
 
@@ -4410,12 +4410,12 @@ snapshots:
 
   path-scurry@2.0.2:
     dependencies:
-      lru-cache: 11.6.7
+      lru-cache: 11.6.8
       minipass: 7.1.3
 
   path-scurry@3.0.3:
     dependencies:
-      lru-cache: 11.6.7
+      lru-cache: 11.6.8
       minipass: 7.1.3
 
   pend@1.2.0: {}
@@ -4530,7 +4530,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  renovate@45.49.13(supports-color@7.2.0)(typanion@3.14.0):
+  renovate@45.50.0(supports-color@7.2.0)(typanion@3.14.0):
     dependencies:
       '@aws-sdk/client-codecommit': 3.1176.0
       '@aws-sdk/client-ec2': 3.1176.0
@@ -4563,7 +4563,7 @@ snapshots:
       '@pnpm/parse-overrides': 1001.0.4
       '@qnighy/marshal': 0.1.3
       '@redis/client': 6.4.0(@opentelemetry/api@1.10.0)
-      '@renovatebot/base-image': 14.18.10(zod@4.6.7)
+      '@renovatebot/base-image': 14.19.0(zod@4.6.7)
       '@renovatebot/detect-tools': 5.0.0
       '@renovatebot/good-enough-parser': 4.0.4
       '@renovatebot/osv-offline': 4.5.13(supports-color@7.2.0)(zod@4.6.7)
