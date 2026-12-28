@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       renovate:
-        specifier: 45.52.0
-        version: 45.52.0(supports-color@7.2.0)(typanion@3.14.0)
+        specifier: 45.53.0
+        version: 45.53.0(supports-color@7.2.0)(typanion@3.14.0)
 
 packages:
 
@@ -147,8 +147,8 @@ packages:
   '@cdktf/hcl2json@0.21.0':
     resolution: {integrity: sha512-cwX3i/mSJI/cRrtqwEPRfawB7pXgNioriSlkvou8LWiCrrcDe9ZtTbAbu8W1tEJQpe1pnX9VEgpzf/BbM7xF8Q==}
 
-  '@containerbase/base@15.1.58':
-    resolution: {integrity: sha512-9RrKzD8IvQeQWxxOKUc/zkWPoAx+AzkrqGeyrzNMOlmE4NiHATzUO38FmfbOS39SW/k9QP1oIXeOY7R1kXfudw==}
+  '@containerbase/base@15.1.59':
+    resolution: {integrity: sha512-/E3T3cCIA1u6ZQ6pnmH7D2ZfNx2hNCze/8HqPpyeVcC5owVJnwssY9/joozbMZscG3eVY4mbAMCyySHTt876dw==}
     engines: {node: '>=24.10.0'}
     peerDependencies:
       zod: ^4.0.0
@@ -445,8 +445,8 @@ packages:
       '@opentelemetry/api':
         optional: true
 
-  '@renovatebot/base-image@14.21.0':
-    resolution: {integrity: sha512-D7dAfhSMjLH86XbT5IuBCqVR0GNJU2500t9+VJpWYGJQobG/6K9RsDUa+do5hWOZM7tAfeSlQVwxLDl3vhREgg==}
+  '@renovatebot/base-image@14.22.0':
+    resolution: {integrity: sha512-WVZsXQXjjnq6X+tsoyAKKuTwWIPB2TDA3mMvLYVvqHay/xi/dMmUz6md6IAv28h30J0iIPmZbi0bOUsmz63pXw==}
     engines: {node: '>=24.10.0'}
     peerDependencies:
       zod: ^4.0.0
@@ -661,6 +661,14 @@ packages:
 
   argparse@3.0.5:
     resolution: {integrity: sha512-U1dXhyJkpza1NJXMyVfCTWtELao3TFxb8BW060AdsHFNCOtfRxPCCB9vQTthvAJJv7WdSX1wFBc6r4/y/zeiyw==}
+
+  async-function@1.0.0:
+    resolution: {integrity: sha512-hsU18Ae8CDTR6Kgu9DYf0EbCr/a5iGL0rytQDobUcdpYOKokk8LEjVphnXkDkgpi0wYVsqrXuP0bZxJaTqdgoA==}
+    engines: {node: '>= 0.4'}
+
+  async-generator-function@1.0.0:
+    resolution: {integrity: sha512-+NAXNqgCrB95ya4Sr66i1CL2hqLVckAk7xwRYWdcm39/ELQ6YNn1aw5r0bdQtqNZgQpEWzc5yc/igXc7aL5SLA==}
+    engines: {node: '>= 0.4'}
 
   async-mutex@0.5.0:
     resolution: {integrity: sha512-1A94B18jkJ3DYq284ohPxoXbfTA5HsQ7/Mf4DEhcyLx3Bz27Rh59iScbB6EPiP+B+joue6YCxcMXSbFC1tZKwA==}
@@ -1100,12 +1108,16 @@ packages:
     resolution: {integrity: sha512-yhdCX17vSQOSwHPsKgTeY/4D/FnD1xgA2tUJ+tvyIlmQUd09xd/2Mt9uot2/QTWc8qlahH0Gjm79nrj1at25AQ==}
     engines: {node: '>=22'}
 
+  generator-function@2.0.1:
+    resolution: {integrity: sha512-SFdFmIJi+ybC0vjlHN0ZGVGHc3lgE0DxPAT0djjVg+kjOnSqclqmj0KQ7ykTOLP6YxoqOvuAODGdcHJn+43q3g==}
+    engines: {node: '>= 0.4'}
+
   get-caller-file@2.0.5:
     resolution: {integrity: sha512-DyFP3BM/3YHTQOCUL/w0OZHR0lpKeGrxotcHWcqNEdnltqFwXVfhEBQ94eIo34AfQpo0rGki4cyIiftY06h2Fg==}
     engines: {node: 6.* || 8.* || >= 10.*}
 
-  get-intrinsic@1.3.0:
-    resolution: {integrity: sha512-9fSjSaos/fRIVIp+xSJlE6lfwhES7LNtKaCBIamHsjr2na1BiABJPo0mOjjz8GJDURarmCPGqaiVg5mfjb98CQ==}
+  get-intrinsic@1.3.1:
+    resolution: {integrity: sha512-fk1ZVEeOX9hVZ6QzoBNEC55+Ucqg4sTVwrVuigZhuRPESVFpMyXnd3sbXvPOwp7Y9riVyANiqhEuRF0G1aVSeQ==}
     engines: {node: '>= 0.4'}
 
   get-proto@1.0.1:
@@ -1874,8 +1886,8 @@ packages:
   remark@15.0.1:
     resolution: {integrity: sha512-Eht5w30ruCXgFmxVUSlNWQ9iiimq07URKeFS3hNc8cUWy1llX4KDWfyEDZRycMc+znsN9Ux5/tJ/BFdgdOwA3A==}
 
-  renovate@45.52.0:
-    resolution: {integrity: sha512-d322uMDfgkT4bZ2kN687eu21XDC59T5JOVXcQdC8KHMUW6ba41s4rvxpi8Kbv2/Y3INo5hIMUprWiqNCrD+LEA==}
+  renovate@45.53.0:
+    resolution: {integrity: sha512-lb/e3QOlWFwdjH3K7JvDmU3rgq9vfp2bvqwhEA1HYp8rLrjsL10p6eCb8oUxDHeQ2bdeJt/D2DceI7sSkQRSOA==}
     engines: {node: ^24.22.3 || ^26.13.1, pnpm: ^11.0.0}
     hasBin: true
 
@@ -2554,7 +2566,7 @@ snapshots:
     dependencies:
       fs-extra: 11.3.0
 
-  '@containerbase/base@15.1.58(zod@4.6.7)':
+  '@containerbase/base@15.1.59(zod@4.6.7)':
     dependencies:
       semver: 7.8.6
     optionalDependencies:
@@ -2859,9 +2871,9 @@ snapshots:
     optionalDependencies:
       '@opentelemetry/api': 1.10.0
 
-  '@renovatebot/base-image@14.21.0(zod@4.6.7)':
+  '@renovatebot/base-image@14.22.0(zod@4.6.7)':
     dependencies:
-      '@containerbase/base': 15.1.58(zod@4.6.7)
+      '@containerbase/base': 15.1.59(zod@4.6.7)
     optionalDependencies:
       zod: 4.6.7
 
@@ -2881,7 +2893,7 @@ snapshots:
 
   '@renovatebot/osv-offline-db@4.5.13(supports-color@7.2.0)(zod@4.6.7)':
     dependencies:
-      '@containerbase/base': 15.1.58(zod@4.6.7)
+      '@containerbase/base': 15.1.59(zod@4.6.7)
       debug: 4.4.3(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
@@ -3116,6 +3128,10 @@ snapshots:
 
   argparse@3.0.5: {}
 
+  async-function@1.0.0: {}
+
+  async-generator-function@1.0.0: {}
+
   async-mutex@0.5.0:
     dependencies:
       tslib: 2.9.1
@@ -3222,7 +3238,7 @@ snapshots:
   call-bound@1.0.4:
     dependencies:
       call-bind-apply-helpers: 1.0.2
-      get-intrinsic: 1.3.0
+      get-intrinsic: 1.3.1
 
   camelcase@5.3.1: {}
 
@@ -3548,15 +3564,20 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
+  generator-function@2.0.1: {}
+
   get-caller-file@2.0.5: {}
 
-  get-intrinsic@1.3.0:
+  get-intrinsic@1.3.1:
     dependencies:
+      async-function: 1.0.0
+      async-generator-function: 1.0.0
       call-bind-apply-helpers: 1.0.2
       es-define-property: 1.0.1
       es-errors: 1.3.0
       es-object-atoms: 1.1.2
       function-bind: 1.1.2
+      generator-function: 2.0.1
       get-proto: 1.0.1
       gopd: 1.2.0
       has-symbols: 1.1.0
@@ -4530,7 +4551,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  renovate@45.52.0(supports-color@7.2.0)(typanion@3.14.0):
+  renovate@45.53.0(supports-color@7.2.0)(typanion@3.14.0):
     dependencies:
       '@aws-sdk/client-codecommit': 3.1176.0
       '@aws-sdk/client-ec2': 3.1176.0
@@ -4563,7 +4584,7 @@ snapshots:
       '@pnpm/parse-overrides': 1001.0.4
       '@qnighy/marshal': 0.1.3
       '@redis/client': 6.4.0(@opentelemetry/api@1.10.0)
-      '@renovatebot/base-image': 14.21.0(zod@4.6.7)
+      '@renovatebot/base-image': 14.22.0(zod@4.6.7)
       '@renovatebot/detect-tools': 5.0.0
       '@renovatebot/good-enough-parser': 4.0.4
       '@renovatebot/osv-offline': 4.5.13(supports-color@7.2.0)(zod@4.6.7)
@@ -4744,14 +4765,14 @@ snapshots:
     dependencies:
       call-bound: 1.0.4
       es-errors: 1.3.0
-      get-intrinsic: 1.3.0
+      get-intrinsic: 1.3.1
       object-inspect: 1.14.0
 
   side-channel-weakmap@1.0.2:
     dependencies:
       call-bound: 1.0.4
       es-errors: 1.3.0
-      get-intrinsic: 1.3.0
+      get-intrinsic: 1.3.1
       object-inspect: 1.14.0
       side-channel-map: 1.0.1
 
