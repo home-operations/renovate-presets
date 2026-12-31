@@ -2,6 +2,6 @@
   "name": "mise-npm-install",
   "private": true,
   "dependencies": {
-    "renovate": "45.56.4"
+    "renovate": "45.57.0"
   }
 }
