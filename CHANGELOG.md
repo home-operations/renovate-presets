@@ -1,5 +1,12 @@
 # Changelog
 
+## [12.1.0](https://github.com/home-operations/renovate-presets/compare/12.0.0...12.1.0) (2026-12-31)
+
+
+### Features
+
+* support versioning in dependency annotations ([#272](https://github.com/home-operations/renovate-presets/issues/272)) ([3d9dc7a](https://github.com/home-operations/renovate-presets/commit/3d9dc7a0ffd09d953e0e50dc58ea82718a073251))
+
 ## [12.0.0](https://github.com/home-operations/renovate-presets/compare/11.0.0...12.0.0) (2026-11-17)
 
 
