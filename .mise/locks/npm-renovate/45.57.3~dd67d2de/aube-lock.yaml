@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       renovate:
-        specifier: 45.57.2
-        version: 45.57.2(supports-color@7.2.0)(typanion@3.14.0)
+        specifier: 45.57.3
+        version: 45.57.3(supports-color@7.2.0)(typanion@3.14.0)
 
 packages:
 
@@ -1426,8 +1426,8 @@ packages:
     resolution: {integrity: sha512-vtEhXh/gNjI9Yg1u4jX/0YVPMvxzHuGgCm6tC5kZyb08yjGWGnqAjGJvcXbqQR2P3MyMEFnRbpcdFS6PBcLqew==}
     engines: {node: '>=12'}
 
-  markdown-it@15.1.1:
-    resolution: {integrity: sha512-WFl3qzM6UE+l16RsKrMG36JkOZKNiKWqnhDvw5ImDyMyqsxYET5IZa8sl1q2I3kal99j+9MKi8xmvIaQ4DG2xg==}
+  markdown-it@15.2.0:
+    resolution: {integrity: sha512-VNZbudCJJe79woBxhGjMtsUuJ3tyh+G7hG0HQRv5QpXx0CgoprqUuGsgeFPF5SjDe1IREN5OchFqx9YWVLk3NQ==}
     hasBin: true
 
   markdown-table@3.1.0:
@@ -1886,8 +1886,8 @@ packages:
   remark@15.0.1:
     resolution: {integrity: sha512-Eht5w30ruCXgFmxVUSlNWQ9iiimq07URKeFS3hNc8cUWy1llX4KDWfyEDZRycMc+znsN9Ux5/tJ/BFdgdOwA3A==}
 
-  renovate@45.57.2:
-    resolution: {integrity: sha512-+R4DOgDE+0teXtb2cdB5+gpn3372N9sjxilB6Xb7slk3YgZKet+6UPfIsOMD+BWhNY4GJfNLZj9UeqEmpzWzhg==}
+  renovate@45.57.3:
+    resolution: {integrity: sha512-nOFNdfdTYlFM14sCU6Csk/QdaFjIhOcrKKAl9K/bsUC+LDyIn8fWYUmNk0IQxLgFccXyNks2fKQSR92k1YklKA==}
     engines: {node: ^24.22.3 || ^26.13.1, pnpm: ^11.0.0}
     hasBin: true
 
@@ -3903,7 +3903,7 @@ snapshots:
 
   luxon@3.7.2: {}
 
-  markdown-it@15.1.1:
+  markdown-it@15.2.0:
     dependencies:
       argparse: 3.0.5
       entities: 8.1.0
@@ -4552,7 +4552,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  renovate@45.57.2(supports-color@7.2.0)(typanion@3.14.0):
+  renovate@45.57.3(supports-color@7.2.0)(typanion@3.14.0):
     dependencies:
       '@aws-sdk/client-codecommit': 3.1176.0
       '@aws-sdk/client-ec2': 3.1176.0
@@ -4639,7 +4639,7 @@ snapshots:
       jsonc-weaver: 0.3.1
       klona: 2.0.6
       luxon: 3.7.2
-      markdown-it: 15.1.1
+      markdown-it: 15.2.0
       markdown-table: 3.1.0
       minimatch: 11.0.21
       moo: 0.5.3
