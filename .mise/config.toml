@@ -9,11 +9,11 @@ node = "26.15.1"
 # no-downgrade trust policy refuses the whole tree. It reaches us through
 # @yarnpkg/core, which requires ^3.2.2 — the floor, so no renovate version can
 # resolve past it. Drop the exclude once upstream publishes an attested release.
-"npm:renovate" = { version = "45.58.0", trust_policy_excludes = [
+"npm:renovate" = { version = "45.59.1", trust_policy_excludes = [
   "@yarnpkg/libzip",
 ] }
 shellcheck = "0.12.0"
-zizmor = "1.33.1"
+zizmor = "1.34.0"
 
 [tasks.lint]
 description = "Check JSON/JSON5, YAML, Markdown, and shell formatting"
